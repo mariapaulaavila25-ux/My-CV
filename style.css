@@ -1,0 +1,111 @@
+body{
+    background-color: #f5faf5;
+    font-family: "Montserrat", sans-serif;
+}
+li{
+    line-height: 24px;
+}
+.contenedor-principal{
+    display: flex;
+    flex-direction: row-reverse;
+    background-color: white;
+    width: 900px;
+    margin: 80px auto;
+    box-shadow: 6px 6px 20px rgba(0,0,0,0.1);
+}
+.informacion-general{
+    width: 70%;
+    padding: 50px 70px;
+    text-align: left;
+}
+.textoverde{
+    color: #14532d;
+}
+.textoblanco{
+    color: white;
+}
+.titulo,
+.perfil-profe,
+.educacion,
+.expelab,
+.habi,
+.habi2{
+    font-size: 20px;
+    margin-top: 30px;
+}
+.nombre{
+    font-size: 36px;
+    font-weight: 400px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.deshv{
+    font-size: 25px;
+}
+.perfil-profesional{
+    text-align: justify;
+    font-size: 14px;
+    line-height: 1.7;
+}
+.expelab{
+    margin-top: 40px;
+    text-align: left;
+}
+.expelab1{
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.expelab2{
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+.expe{
+    font-size: 13px;
+    line-height: 1.6;
+}
+.edu h4,
+.educa h4{
+    margin-bottom: 5px;
+    font-size:15px;
+}
+.edu1,
+.edu2{
+    font-size: 13px;
+}
+.spanred,
+.enlacered{
+    color: #14532d;
+}
+.info2{
+    width: 30%;
+    background-color: #14532d;
+    padding: 40px 25px;
+    text-align: center;
+}
+.info2 img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    
+}
+.contac{
+    padding-left: 20px;
+    text-align: left;
+    font-size: 18px;
+}
+.contac1,
+.contac2{
+    padding-left: 10px;
+    font-size:17px;
+}
+.habilidades-tecnicas,
+.habilidades-blandas{
+    text-align: left;
+    padding-left:20px;
+}
+.habilidades-tecnicas ul,
+.habilidades-blandas ul{
+    padding-left: 30px;
+}
